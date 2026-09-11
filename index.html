@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chameleon PDF — PowerPoint, Word and Excel to PDF, offline</title>
+<meta name="description" content="Convert PowerPoint, Word and Excel files to PDF on your Android phone. Works offline, nothing is uploaded, no account, no ads.">
+<meta property="og:title" content="Chameleon PDF">
+<meta property="og:description" content="PowerPoint, Word and Excel to PDF on your phone. Offline. Nothing uploaded.">
+<meta property="og:image" content="img/icon.png">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --navy:#06104C; --navy2:#0E1B3D; --green:#4FB286; --ink:#101828; --muted:#5B6474; --bg:#F6F8FB; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 -apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  a { color:inherit; }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 22px; }
+  header { background:linear-gradient(160deg,var(--navy2),var(--navy)); color:#fff; padding:64px 0 72px; }
+  .hero { display:flex; gap:40px; align-items:center; flex-wrap:wrap; }
+  .hero img.icon { width:120px; height:120px; border-radius:28px; box-shadow:0 12px 40px #0006; }
+  .hero h1 { font-size:clamp(2rem,5vw,3rem); line-height:1.1; margin:0 0 12px; }
+  .hero p { color:#C9D2EA; font-size:1.15rem; margin:0 0 26px; max-width:34rem; }
+  .btn { display:inline-block; background:var(--green); color:var(--navy); font-weight:700; text-decoration:none;
+         padding:14px 26px; border-radius:14px; }
+  .btn:hover { filter:brightness(1.07); }
+  .chips { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+  .chips span { border:1.5px solid #ffffff40; border-radius:999px; padding:4px 14px; font-size:.9rem; color:#E3E8F5; }
+  section { padding:64px 0; }
+  h2 { font-size:1.8rem; margin:0 0 28px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+  .card { background:#fff; border-radius:18px; padding:22px; box-shadow:0 2px 10px #0000000d; }
+  .card h3 { margin:0 0 6px; font-size:1.1rem; }
+  .card p { margin:0; color:var(--muted); font-size:.97rem; }
+  .shots { display:flex; gap:16px; overflow-x:auto; padding-bottom:10px; scroll-snap-type:x mandatory; }
+  .shots img { height:520px; max-height:70vh; border-radius:18px; scroll-snap-align:start; box-shadow:0 6px 24px #0002; }
+  .privacy { background:#fff; }
+  .privacy p { color:var(--muted); max-width:44rem; }
+  footer { background:var(--navy); color:#AEB8D6; font-size:.9rem; padding:34px 0; }
+  footer a { color:#fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hero">
+    <img class="icon" src="img/icon.png" alt="Chameleon PDF icon">
+    <div>
+      <h1>PowerPoint, Word and Excel to PDF — offline</h1>
+      <p>Chameleon PDF runs a real office engine on your phone. Your files are never uploaded, no account is needed, and it works in airplane mode.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.bukalemun.pdf">Get it on Google Play</a>
+      <div class="chips"><span>Offline</span><span>No ads</span><span>No watermark</span><span>No sign-up</span></div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>Three formats, one app</h3><p>PPT, PPTX, DOC, DOCX, XLS, XLSX and OpenDocument files become PDF.</p></div>
+      <div class="card"><h3>Layout survives</h3><p>Slides keep their colours, tables and fonts. Documents keep headings and spacing.</p></div>
+      <div class="card"><h3>Wide sheets fit</h3><p>Spreadsheet columns are scaled to the page, so no column ends up on a separate page.</p></div>
+      <div class="card"><h3>PDF to images</h3><p>Save any page as JPG or PNG and share it in one tap.</p></div>
+      <div class="card"><h3>From your file manager</h3><p>Tap a file anywhere on your phone and choose Convert to PDF.</p></div>
+      <div class="card"><h3>PDF tools</h3><p>Merge, split, reorder, rotate, compress and add pages.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>Screenshots</h2>
+    <div class="shots">
+      <img src="img/01-offline.jpg" alt="Works without internet" loading="lazy">
+      <img src="img/02-formats.jpg" alt="PowerPoint, Word and Excel" loading="lazy">
+      <img src="img/03-slides.jpg" alt="Slides keep their design" loading="lazy">
+      <img src="img/04-word.jpg" alt="Word documents" loading="lazy">
+      <img src="img/05-excel.jpg" alt="Wide spreadsheets fit the page" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="privacy">
+  <div class="wrap">
+    <h2>Your files stay yours</h2>
+    <p>Chameleon PDF collects no personal data and has no analytics. Conversion happens entirely on your device. The only network use is Google Play billing for Pro. <a href="privacy.html">Read the privacy policy</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Chameleon PDF is powered by the LibreOffice engine. Our changes are published under the Mozilla Public License:
+    <a href="https://github.com/m-Emir2133/bukalemun-lo-patches">source code</a> · <a href="privacy.html">Privacy</a><br>
+    LibreOffice is a registered trademark of The Document Foundation. Chameleon PDF is not affiliated with or endorsed by The Document Foundation.
+    Google Play is a trademark of Google LLC.
+  </div>
+</footer>
+
+</body>
+</html>
