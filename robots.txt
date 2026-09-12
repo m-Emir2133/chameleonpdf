@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m-emir2133.github.io/chameleonpdf/sitemap.xml
